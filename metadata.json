@@ -1,0 +1,7 @@
+{
+  "name": "Inventory Management System",
+  "description": "A comprehensive Inventory Management System built with React, TypeScript, and Tailwind CSS. It features product management, a point-of-sale cart system, sales tracking, and a dynamic dashboard with charts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
